@@ -1,0 +1,601 @@
+{
+  "companies": [
+    {
+      "id": "fallback-0-australianvenuecoavc",
+      "name": "Australian Venue Co (AVC)",
+      "slug": "australian-venue-co-avc",
+      "segment": "MultiVenueGroup",
+      "primaryMarket": "Melbourne",
+      "links": {},
+      "decisionMaker": {
+        "name": "DEMO Contact",
+        "title": "Partnerships Lead"
+      },
+      "notes": "FALLBACK SEED",
+      "emailDraft": "Hi team Australian Venue Co (AVC),\n\nWe built SunStay to help Melbourne partners schedule activations around perfect sun hours. Here’s a fast summary:\n- Live weather suitability scoring (SunHour) for each venue\n- Outreach kit for your decision makers\n- Zero-risk pilot with localised reporting\n\nIf you’re open to a 12-minute call next week, I’ll bring your dashboard and a proposed test.",
+      "venues": [
+        {
+          "name": "Garden State Hotel",
+          "suburb": "Melbourne CBD",
+          "lat": -37.8138,
+          "lng": 144.965
+        }
+      ],
+      "verified": true,
+      "createdFrom": {
+        "outreachSheet": false,
+        "decisionMakerSheet": true,
+        "briefFile": false
+      }
+    },
+    {
+      "id": "fallback-1-alhhotels",
+      "name": "ALH Hotels",
+      "slug": "alh-hotels",
+      "segment": "MultiVenueGroup",
+      "primaryMarket": "Melbourne",
+      "links": {},
+      "decisionMaker": {
+        "name": "DEMO Contact",
+        "title": "Partnerships Lead"
+      },
+      "notes": "FALLBACK SEED",
+      "emailDraft": "Hi team ALH Hotels,\n\nWe built SunStay to help Melbourne partners schedule activations around perfect sun hours. Here’s a fast summary:\n- Live weather suitability scoring (SunHour) for each venue\n- Outreach kit for your decision makers\n- Zero-risk pilot with localised reporting\n\nIf you’re open to a 12-minute call next week, I’ll bring your dashboard and a proposed test.",
+      "venues": [
+        {
+          "name": "Young & Jackson",
+          "suburb": "Melbourne CBD",
+          "lat": -37.8172,
+          "lng": 144.9671
+        }
+      ],
+      "verified": true,
+      "createdFrom": {
+        "outreachSheet": false,
+        "decisionMakerSheet": true,
+        "briefFile": false
+      }
+    },
+    {
+      "id": "fallback-2-goodcompanybargroupgcbg",
+      "name": "Good Company Bar Group (GCBG)",
+      "slug": "good-company-bar-group-gcbg",
+      "segment": "MultiVenueGroup",
+      "primaryMarket": "Melbourne",
+      "links": {},
+      "decisionMaker": {
+        "name": "DEMO Contact",
+        "title": "Partnerships Lead"
+      },
+      "notes": "FALLBACK SEED",
+      "emailDraft": "Hi team Good Company Bar Group (GCBG),\n\nWe built SunStay to help Melbourne partners schedule activations around perfect sun hours. Here’s a fast summary:\n- Live weather suitability scoring (SunHour) for each venue\n- Outreach kit for your decision makers\n- Zero-risk pilot with localised reporting\n\nIf you’re open to a 12-minute call next week, I’ll bring your dashboard and a proposed test.",
+      "venues": [
+        {
+          "name": "Good Company Docklands",
+          "suburb": "Docklands",
+          "lat": -37.8145,
+          "lng": 144.9447
+        }
+      ],
+      "verified": true,
+      "createdFrom": {
+        "outreachSheet": false,
+        "decisionMakerSheet": true,
+        "briefFile": false
+      }
+    },
+    {
+      "id": "fallback-3-redrockvenues",
+      "name": "Red Rock Venues",
+      "slug": "red-rock-venues",
+      "segment": "MultiVenueGroup",
+      "primaryMarket": "Melbourne",
+      "links": {},
+      "decisionMaker": {
+        "name": "DEMO Contact",
+        "title": "Partnerships Lead"
+      },
+      "notes": "FALLBACK SEED",
+      "emailDraft": "Hi team Red Rock Venues,\n\nWe built SunStay to help Melbourne partners schedule activations around perfect sun hours. Here’s a fast summary:\n- Live weather suitability scoring (SunHour) for each venue\n- Outreach kit for your decision makers\n- Zero-risk pilot with localised reporting\n\nIf you’re open to a 12-minute call next week, I’ll bring your dashboard and a proposed test.",
+      "venues": [
+        {
+          "name": "Transport Hotel",
+          "suburb": "Federation Square",
+          "lat": -37.8175,
+          "lng": 144.969
+        }
+      ],
+      "verified": true,
+      "createdFrom": {
+        "outreachSheet": false,
+        "decisionMakerSheet": true,
+        "briefFile": false
+      }
+    },
+    {
+      "id": "fallback-4-atlanticgroup",
+      "name": "Atlantic Group",
+      "slug": "atlantic-group",
+      "segment": "MultiVenueGroup",
+      "primaryMarket": "Melbourne",
+      "links": {},
+      "decisionMaker": {
+        "name": "DEMO Contact",
+        "title": "Partnerships Lead"
+      },
+      "notes": "FALLBACK SEED",
+      "emailDraft": "Hi team Atlantic Group,\n\nWe built SunStay to help Melbourne partners schedule activations around perfect sun hours. Here’s a fast summary:\n- Live weather suitability scoring (SunHour) for each venue\n- Outreach kit for your decision makers\n- Zero-risk pilot with localised reporting\n\nIf you’re open to a 12-minute call next week, I’ll bring your dashboard and a proposed test.",
+      "venues": [
+        {
+          "name": "The Atlantic",
+          "suburb": "Southbank",
+          "lat": -37.822,
+          "lng": 144.9644
+        }
+      ],
+      "verified": true,
+      "createdFrom": {
+        "outreachSheet": false,
+        "decisionMakerSheet": true,
+        "briefFile": false
+      }
+    },
+    {
+      "id": "fallback-5-jbshospitalityeventsgroup",
+      "name": "JBS Hospitality & Events Group",
+      "slug": "jbs-hospitality-events-group",
+      "segment": "MultiVenueGroup",
+      "primaryMarket": "Melbourne",
+      "links": {},
+      "decisionMaker": {
+        "name": "DEMO Contact",
+        "title": "Partnerships Lead"
+      },
+      "notes": "FALLBACK SEED",
+      "emailDraft": "Hi team JBS Hospitality & Events Group,\n\nWe built SunStay to help Melbourne partners schedule activations around perfect sun hours. Here’s a fast summary:\n- Live weather suitability scoring (SunHour) for each venue\n- Outreach kit for your decision makers\n- Zero-risk pilot with localised reporting\n\nIf you’re open to a 12-minute call next week, I’ll bring your dashboard and a proposed test.",
+      "venues": [
+        {
+          "name": "The Park Melbourne",
+          "suburb": "Albert Park",
+          "lat": -37.849,
+          "lng": 144.9805
+        }
+      ],
+      "verified": true,
+      "createdFrom": {
+        "outreachSheet": false,
+        "decisionMakerSheet": true,
+        "briefFile": false
+      }
+    },
+    {
+      "id": "fallback-6-ghanemgroup",
+      "name": "Ghanem Group",
+      "slug": "ghanem-group",
+      "segment": "MultiVenueGroup",
+      "primaryMarket": "Melbourne",
+      "links": {},
+      "decisionMaker": {},
+      "notes": "FALLBACK SEED",
+      "venues": [
+        {
+          "name": "Byblos Bar & Restaurant",
+          "suburb": "Docklands",
+          "lat": -37.821,
+          "lng": 144.9615
+        }
+      ],
+      "verified": false,
+      "createdFrom": {
+        "outreachSheet": false,
+        "decisionMakerSheet": false,
+        "briefFile": false
+      }
+    },
+    {
+      "id": "fallback-7-merivale",
+      "name": "Merivale",
+      "slug": "merivale",
+      "segment": "MultiVenueGroup",
+      "primaryMarket": "Melbourne",
+      "links": {},
+      "decisionMaker": {},
+      "notes": "FALLBACK SEED",
+      "venues": [
+        {
+          "name": "CBD Signature Venue",
+          "suburb": "Melbourne CBD",
+          "lat": -37.82,
+          "lng": 144.97
+        }
+      ],
+      "verified": false,
+      "createdFrom": {
+        "outreachSheet": false,
+        "decisionMakerSheet": false,
+        "briefFile": false
+      }
+    },
+    {
+      "id": "fallback-8-punthillapartmenthotels",
+      "name": "Punthill Apartment Hotels",
+      "slug": "punthill-apartment-hotels",
+      "segment": "HotelOperator",
+      "primaryMarket": "Melbourne",
+      "links": {},
+      "decisionMaker": {},
+      "notes": "FALLBACK SEED",
+      "venues": [
+        {
+          "name": "Punthill Little Bourke",
+          "suburb": "Melbourne CBD",
+          "lat": -37.8117,
+          "lng": 144.9696
+        }
+      ],
+      "verified": false,
+      "createdFrom": {
+        "outreachSheet": false,
+        "decisionMakerSheet": false,
+        "briefFile": false
+      }
+    },
+    {
+      "id": "fallback-9-accorapartmenthotelsmelbourne",
+      "name": "Accor apartment hotels (Melbourne)",
+      "slug": "accor-apartment-hotels-melbourne",
+      "segment": "HotelOperator",
+      "primaryMarket": "Melbourne",
+      "links": {},
+      "decisionMaker": {},
+      "notes": "FALLBACK SEED",
+      "venues": [
+        {
+          "name": "Novotel Melbourne on Collins",
+          "suburb": "Melbourne CBD",
+          "lat": -37.815,
+          "lng": 144.9655
+        }
+      ],
+      "verified": false,
+      "createdFrom": {
+        "outreachSheet": false,
+        "decisionMakerSheet": false,
+        "briefFile": false
+      }
+    },
+    {
+      "id": "fallback-10-pullmanmelbournecitycentreblossomrooftopbar",
+      "name": "Pullman Melbourne City Centre (Blossom Rooftop Bar)",
+      "slug": "pullman-melbourne-city-centre-blossom-rooftop-bar",
+      "segment": "HotelOperator",
+      "primaryMarket": "Melbourne",
+      "links": {},
+      "decisionMaker": {},
+      "notes": "FALLBACK SEED",
+      "venues": [
+        {
+          "name": "Blossom Rooftop Bar",
+          "suburb": "Melbourne CBD",
+          "lat": -37.814,
+          "lng": 144.962
+        }
+      ],
+      "verified": false,
+      "createdFrom": {
+        "outreachSheet": false,
+        "decisionMakerSheet": false,
+        "briefFile": false
+      }
+    },
+    {
+      "id": "fallback-11-sheratonmelbournehotelterracebar",
+      "name": "Sheraton Melbourne Hotel (Terrace Bar)",
+      "slug": "sheraton-melbourne-hotel-terrace-bar",
+      "segment": "HotelOperator",
+      "primaryMarket": "Melbourne",
+      "links": {},
+      "decisionMaker": {},
+      "notes": "FALLBACK SEED",
+      "venues": [
+        {
+          "name": "Terrace Bar",
+          "suburb": "Parliament Precinct",
+          "lat": -37.8125,
+          "lng": 144.972
+        }
+      ],
+      "verified": false,
+      "createdFrom": {
+        "outreachSheet": false,
+        "decisionMakerSheet": false,
+        "briefFile": false
+      }
+    },
+    {
+      "id": "fallback-12-bnbbutler",
+      "name": "BNB Butler",
+      "slug": "bnb-butler",
+      "segment": "ShortStayManager",
+      "primaryMarket": "Melbourne",
+      "links": {},
+      "decisionMaker": {},
+      "notes": "FALLBACK SEED",
+      "venues": [
+        {
+          "name": "CBD Portfolio",
+          "suburb": "Melbourne CBD",
+          "lat": -37.81,
+          "lng": 144.965
+        }
+      ],
+      "verified": false,
+      "createdFrom": {
+        "outreachSheet": false,
+        "decisionMakerSheet": false,
+        "briefFile": false
+      }
+    },
+    {
+      "id": "fallback-13-madecomfy",
+      "name": "MadeComfy",
+      "slug": "madecomfy",
+      "segment": "ShortStayManager",
+      "primaryMarket": "Melbourne",
+      "links": {},
+      "decisionMaker": {},
+      "notes": "FALLBACK SEED",
+      "venues": [
+        {
+          "name": "Premium Stays Melbourne",
+          "suburb": "Carlton",
+          "lat": -37.804,
+          "lng": 144.971
+        }
+      ],
+      "verified": false,
+      "createdFrom": {
+        "outreachSheet": false,
+        "decisionMakerSheet": false,
+        "briefFile": false
+      }
+    },
+    {
+      "id": "fallback-14-hometime",
+      "name": "Hometime",
+      "slug": "hometime",
+      "segment": "ShortStayManager",
+      "primaryMarket": "Melbourne",
+      "links": {},
+      "decisionMaker": {},
+      "notes": "FALLBACK SEED",
+      "venues": [
+        {
+          "name": "Inner East Collection",
+          "suburb": "Hawthorn",
+          "lat": -37.824,
+          "lng": 145.035
+        }
+      ],
+      "verified": false,
+      "createdFrom": {
+        "outreachSheet": false,
+        "decisionMakerSheet": false,
+        "briefFile": false
+      }
+    },
+    {
+      "id": "fallback-15-labodeaccommodation",
+      "name": "L'Abode Accommodation",
+      "slug": "l-abode-accommodation",
+      "segment": "ShortStayManager",
+      "primaryMarket": "Melbourne",
+      "links": {},
+      "decisionMaker": {},
+      "notes": "FALLBACK SEED",
+      "venues": [
+        {
+          "name": "Albert Park Residences",
+          "suburb": "Albert Park",
+          "lat": -37.842,
+          "lng": 144.96
+        }
+      ],
+      "verified": false,
+      "createdFrom": {
+        "outreachSheet": false,
+        "decisionMakerSheet": false,
+        "briefFile": false
+      }
+    },
+    {
+      "id": "fallback-16-propertymums",
+      "name": "Property Mums",
+      "slug": "property-mums",
+      "segment": "ShortStayManager",
+      "primaryMarket": "Melbourne",
+      "links": {},
+      "decisionMaker": {},
+      "notes": "FALLBACK SEED",
+      "venues": [
+        {
+          "name": "Brighton Beach Villas",
+          "suburb": "Brighton",
+          "lat": -37.853,
+          "lng": 144.996
+        }
+      ],
+      "verified": false,
+      "createdFrom": {
+        "outreachSheet": false,
+        "decisionMakerSheet": false,
+        "briefFile": false
+      }
+    },
+    {
+      "id": "fallback-17-urbanrest",
+      "name": "Urban Rest",
+      "slug": "urban-rest",
+      "segment": "ShortStayManager",
+      "primaryMarket": "Melbourne",
+      "links": {},
+      "decisionMaker": {},
+      "notes": "FALLBACK SEED",
+      "venues": [
+        {
+          "name": "Southbank Collection",
+          "suburb": "Southbank",
+          "lat": -37.824,
+          "lng": 144.99
+        }
+      ],
+      "verified": false,
+      "createdFrom": {
+        "outreachSheet": false,
+        "decisionMakerSheet": false,
+        "briefFile": false
+      }
+    }
+  ],
+  "extraProspects": [
+    {
+      "id": "extra-staypilot",
+      "name": "Staypilot (Geelong/Mornington/Bellarine)",
+      "slug": "staypilot-geelong-mornington-bellarine",
+      "segment": "ShortStayManager",
+      "primaryMarket": "Geelong & Mornington",
+      "links": {},
+      "decisionMaker": {},
+      "notes": "Extra prospect",
+      "venues": [
+        {
+          "name": "Bellarine & Mornington Portfolio",
+          "lat": -38.1499,
+          "lng": 144.3617
+        }
+      ],
+      "verified": false,
+      "createdFrom": {
+        "outreachSheet": false,
+        "decisionMakerSheet": false,
+        "briefFile": false
+      }
+    },
+    {
+      "id": "extra-oasis-stay",
+      "name": "Oasis Stay (South Melbourne Portfolio)",
+      "slug": "oasis-stay-south-melbourne-portfolio",
+      "segment": "ShortStayManager",
+      "primaryMarket": "Melbourne",
+      "links": {},
+      "decisionMaker": {},
+      "notes": "Extra prospect",
+      "venues": [
+        {
+          "name": "South Melbourne Portfolio",
+          "lat": -37.832,
+          "lng": 144.958
+        }
+      ],
+      "verified": false,
+      "createdFrom": {
+        "outreachSheet": false,
+        "decisionMakerSheet": false,
+        "briefFile": false
+      }
+    },
+    {
+      "id": "extra-lanestay",
+      "name": "LaneStay (CBD Portfolio)",
+      "slug": "lanestay-cbd-portfolio",
+      "segment": "ShortStayManager",
+      "primaryMarket": "Melbourne",
+      "links": {},
+      "decisionMaker": {},
+      "notes": "Extra prospect",
+      "venues": [
+        {
+          "name": "CBD Portfolio",
+          "lat": -37.811,
+          "lng": 144.9635
+        }
+      ],
+      "verified": false,
+      "createdFrom": {
+        "outreachSheet": false,
+        "decisionMakerSheet": false,
+        "briefFile": false
+      }
+    },
+    {
+      "id": "extra-method-stay",
+      "name": "Method Stay (Carlton Portfolio)",
+      "slug": "method-stay-carlton-portfolio",
+      "segment": "ShortStayManager",
+      "primaryMarket": "Melbourne",
+      "links": {},
+      "decisionMaker": {},
+      "notes": "Extra prospect",
+      "venues": [
+        {
+          "name": "Carlton Portfolio",
+          "lat": -37.799,
+          "lng": 144.966
+        }
+      ],
+      "verified": false,
+      "createdFrom": {
+        "outreachSheet": false,
+        "decisionMakerSheet": false,
+        "briefFile": false
+      }
+    },
+    {
+      "id": "extra-live-luxe",
+      "name": "Live Luxe (South Yarra Portfolio)",
+      "slug": "live-luxe-south-yarra-portfolio",
+      "segment": "ShortStayManager",
+      "primaryMarket": "Melbourne",
+      "links": {},
+      "decisionMaker": {},
+      "notes": "Extra prospect",
+      "venues": [
+        {
+          "name": "South Yarra Portfolio",
+          "lat": -37.839,
+          "lng": 144.996
+        }
+      ],
+      "verified": false,
+      "createdFrom": {
+        "outreachSheet": false,
+        "decisionMakerSheet": false,
+        "briefFile": false
+      }
+    },
+    {
+      "id": "extra-johny-chhy",
+      "name": "Johny Chhy (Docklands Portfolio)",
+      "slug": "johny-chhy-docklands-portfolio",
+      "segment": "ShortStayManager",
+      "primaryMarket": "Melbourne",
+      "links": {},
+      "decisionMaker": {},
+      "notes": "Extra prospect",
+      "venues": [
+        {
+          "name": "Docklands Portfolio",
+          "lat": -37.8158,
+          "lng": 144.947
+        }
+      ],
+      "verified": false,
+      "createdFrom": {
+        "outreachSheet": false,
+        "decisionMakerSheet": false,
+        "briefFile": false
+      }
+    }
+  ],
+  "generatedAt": "2026-01-01T03:07:21.561Z"
+}
